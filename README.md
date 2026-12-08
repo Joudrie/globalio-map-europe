@@ -10,7 +10,7 @@ it here. A full publish replaces this repo's content and history with one commit
 so old files don't pile up; a country published on its own (`--push-country`)
 is one commit on top, and every so often they're squashed into one again.
 
-Now: 1414 levels, 10934 flags, 188.5 MB.
+Now: 1524 levels, 11480 flags, 196.7 MB.
 
 Sources: the boundaries are the US Census Bureau's, Statistics Canada's, Natural
 Earth's, IBGE's, CBS's, swisstopo's, OCHA's (from each country's statistics or
